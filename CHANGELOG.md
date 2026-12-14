@@ -1,6 +1,6 @@
 # Changelog
 
-## [5.110.0] - 2026-09-19
+## [5.111.0] - 2026-12-14
 
 ### Added
 
@@ -15,11 +15,47 @@
 
 ### Fixed
 
--   `None` Nothing Fixed
+-   `None` Nothing fixed
 
 ### Removed
 
--   `None` Nothing Removed
+-   `None` Nothing removed
+
+## [5.110.0] - 2026-10-20
+
+### Added
+
+-   `Enhancement` Add new copy method that is a wrapper for PROC COPY.  New tests and documentation were added for this feature as well.
+
+### Changed
+
+-   `None` Nothing Changed
+
+### Fixed
+
+-   `None` Nothing fixed
+
+### Removed
+
+-   `None` Nothing removed
+
+## [5.109.4] - 2026-10-16
+
+### Added
+
+-   `None` Nothing Added
+
+### Changed
+
+-   `None` Nothing Changed
+
+### Fixed
+
+-   `Bug Fix` Fixes extended attribute issue in schema method.  If extended attributes were created without the same case as the dataset column, the the schema method was not adding them to it's output.  This fix normalizes the extended attribute column names in order to fix this issue.
+
+### Removed
+
+-   `None` Nothing removed
 
 ## [5.109.3] - 2026-09-18
 
