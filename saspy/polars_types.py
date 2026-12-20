@@ -117,6 +117,9 @@ class PolarsTypeMapper:
         if not POLARS_AVAILABLE:
             return None
 
+        if isinstance(sas_type, str):
+            sas_type = sas_type.upper()
+
         if sas_type == 'C' or sas_type == 'CHAR':
             return pl.String
 
